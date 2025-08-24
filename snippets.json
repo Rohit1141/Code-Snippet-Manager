@@ -1,0 +1,18 @@
+[
+  {
+    "title": "for",
+    "language": "java",
+    "code": "for(int i=0;i<n;i++){}\nend\nEnd",
+    "description": "it range",
+    "createdDate": "2025-08-24 00:04:31",
+    "tags": ["java", "loop"]
+  },
+  {
+    "title": "table",
+    "language": "java",
+    "code": "for(int i=0;i<n;i++){}",
+    "description": "range",
+    "createdDate": "2025-08-24 00:09:11",
+    "tags": ["loop", "table"]
+  }
+]
